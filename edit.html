@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Редактирование опроса</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="editor-shell" aria-labelledby="editor-title">
+      <header class="editor-topbar">
+        <a class="back-link" href="index.html" aria-label="Вернуться на главную">
+          <span class="back-icon" aria-hidden="true">←</span>
+          <span id="editor-title">Редактирование</span>
+        </a>
+      </header>
+
+      <form class="editor-form">
+        <label class="title-label" for="survey-title">Название</label>
+        <textarea class="title-input auto-resize" id="survey-title" name="survey-title" rows="1" autocomplete="off"></textarea>
+
+        <div class="questions-list" aria-live="polite"></div>
+
+        <div class="question-builder">
+          <button class="question-add" type="button" aria-expanded="false" aria-controls="question-types">
+            <img src="иконки/плюс иконка.png" alt="" />
+          </button>
+
+          <div class="question-types" id="question-types" aria-label="Типы вопросов">
+            <button class="question-type" type="button" data-question-type="single" aria-label="Вопрос с одним ответом">
+              <img src="иконки/один ответ иконка.png" alt="" />
+            </button>
+            <button class="question-type" type="button" data-question-type="multiple" aria-label="Вопрос с несколькими ответами">
+              <img src="иконки/несколько ответов иконка.png" alt="" />
+            </button>
+            <button class="question-type" type="button" data-question-type="text" aria-label="Вопрос с письменным ответом">
+              <img src="иконки/письменный ответ иконка.png" alt="" />
+            </button>
+          </div>
+        </div>
+
+        <button class="save-survey" type="submit">Сохранить</button>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

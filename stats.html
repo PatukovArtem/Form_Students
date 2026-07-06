@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Статистика опроса</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stats-shell" aria-labelledby="stats-title">
+      <header class="stats-topbar">
+        <a class="stats-back-link" href="index.html" aria-label="Вернуться на главную">
+          <span class="stats-back-icon" aria-hidden="true">←</span>
+          <span id="stats-title">Статистика</span>
+        </a>
+      </header>
+
+      <section class="stats-content" aria-label="Статистика опроса">
+        <h1 class="stats-survey-title">Тема опроса</h1>
+        <p class="stats-total">Кол-во прохождений: 0</p>
+        <div class="stats-question-list"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

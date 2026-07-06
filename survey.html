@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Прохождение опроса</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="survey-shell" aria-labelledby="survey-title">
+      <header class="survey-topbar">
+        <a class="survey-back-link" href="index.html" aria-label="Вернуться на главную">
+          <span class="survey-back-icon" aria-hidden="true">←</span>
+          <span id="survey-title">Тема вопроса</span>
+        </a>
+      </header>
+
+      <form class="survey-pass-form">
+        <div class="survey-question-list"></div>
+        <button class="answer-survey" type="submit">Ответить</button>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
